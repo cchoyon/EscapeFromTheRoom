@@ -1,0 +1,66 @@
+[gd_scene load_steps=2 format=3 uid="uid://dnvb5rvnf4ysd"]
+
+[ext_resource type="Script" uid="uid://b48n8enwpdil4" path="res://tscnes/control.gd" id="1_74mw7"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_74mw7")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 46.999996
+offset_top = 4.9999995
+offset_right = 369.0
+offset_bottom = 141.0
+scale = Vector2(1.72, 2.5600002)
+
+[node name="password" type="Label" parent="."]
+layout_mode = 0
+offset_left = 251.0
+offset_top = 110.0
+offset_right = 329.0
+offset_bottom = 133.0
+theme_override_font_sizes/font_size = 21
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 250.0
+offset_top = 57.0
+offset_right = 328.0
+offset_bottom = 80.0
+text = "write password"
+
+[node name="error_message" type="Label" parent="."]
+layout_mode = 0
+offset_left = 224.0
+offset_top = 158.0
+offset_right = 302.0
+offset_bottom = 198.0
+theme_override_font_sizes/font_size = 21
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 91.0
+offset_top = 235.0
+offset_right = 187.0
+offset_bottom = 268.5
+scale = Vector2(2, 2)
+theme_override_font_sizes/font_size = 16
+text = "ENTER"
+
+[node name="Button2" type="Button" parent="."]
+layout_mode = 0
+offset_left = 321.0
+offset_top = 238.0
+offset_right = 417.0
+offset_bottom = 262.5
+scale = Vector2(2, 2)
+text = "BACK TO GAME"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

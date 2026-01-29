@@ -1,0 +1,24 @@
+[gd_scene load_steps=3 format=3 uid="uid://bvsvfqmm1ulnd"]
+
+[ext_resource type="Texture2D" uid="uid://cxh5ogfnxy8eg" path="res://Assets/back.png" id="1_y4j0e"]
+[ext_resource type="FontFile" uid="uid://bfthm4axpfmo0" path="res://Minecraftia-Regular.ttf" id="2_hb0to"]
+
+[node name="CanvasLayer" type="CanvasLayer"]
+
+[node name="TextureRect" type="TextureRect" parent="."]
+offset_left = 205.0
+offset_top = 89.0
+offset_right = 254.049
+offset_bottom = 151.0
+scale = Vector2(4.8, 4.32)
+texture = ExtResource("1_y4j0e")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 251.0
+offset_top = 193.0
+offset_right = 461.0
+offset_bottom = 229.0
+theme_override_fonts/font = ExtResource("2_hb0to")
+theme_override_font_sizes/font_size = 8
+text = "Even if unseen,
+ love always leaves a trace."

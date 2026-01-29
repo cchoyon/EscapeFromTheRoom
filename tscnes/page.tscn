@@ -1,0 +1,33 @@
+[gd_scene load_steps=3 format=3 uid="uid://dtidxwc66iium"]
+
+[ext_resource type="Texture2D" uid="uid://bujl2amc8u6i2" path="res://Assets/page.png" id="1_re72x"]
+[ext_resource type="FontFile" uid="uid://c33myt8ty3d6i" path="res://PressStart2P-Regular.ttf" id="2_i7icp"]
+
+[node name="CanvasLayer" type="CanvasLayer"]
+
+[node name="TextureRect" type="TextureRect" parent="."]
+z_index = 1
+y_sort_enabled = true
+offset_left = 205.0
+offset_top = 89.0
+offset_right = 254.0
+offset_bottom = 151.0
+scale = Vector2(4.800001, 4.3200006)
+texture = ExtResource("1_re72x")
+
+[node name="Label" type="Label" parent="."]
+z_index = 1
+y_sort_enabled = true
+offset_left = 248.0
+offset_top = 111.0
+offset_right = 992.0
+offset_bottom = 194.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_constants/line_spacing = 9
+theme_override_fonts/font = ExtResource("2_i7icp")
+theme_override_font_sizes/font_size = 8
+text = "Distance means
+nothing, if the
+heart beats for you.
+Patience is the
+proof of love."

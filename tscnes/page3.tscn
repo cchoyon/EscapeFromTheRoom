@@ -1,0 +1,28 @@
+[gd_scene load_steps=3 format=3 uid="uid://hiaj8nc62225"]
+
+[ext_resource type="Texture2D" uid="uid://brn763kr5fy2d" path="res://Assets/page3.png" id="1_ttrch"]
+[ext_resource type="FontFile" uid="uid://c33myt8ty3d6i" path="res://PressStart2P-Regular.ttf" id="2_pufqg"]
+
+[node name="CanvasLayer" type="CanvasLayer"]
+
+[node name="TextureRect" type="TextureRect" parent="."]
+offset_left = 205.0
+offset_top = 89.0
+offset_right = 254.049
+offset_bottom = 151.0
+scale = Vector2(4.8, 4.32)
+texture = ExtResource("1_ttrch")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 235.0
+offset_top = 110.0
+offset_right = 921.0
+offset_bottom = 133.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_constants/line_spacing = 10
+theme_override_fonts/font = ExtResource("2_pufqg")
+theme_override_font_sizes/font_size = 8
+text = "Love is never in a rush;
+it has its own time.
+Some things are meant to 
+arrive slowly."

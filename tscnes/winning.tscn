@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cdgei6nutqj28"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 47.0
+offset_right = 369.0
+offset_bottom = 136.0
+scale = Vector2(1.72, 2.56)
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 196.0
+offset_top = 147.0
+offset_right = 356.0
+offset_bottom = 170.0
+text = "CONGRATULATIONS! YoU WON"

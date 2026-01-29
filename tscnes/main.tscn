@@ -1,0 +1,418 @@
+[gd_scene load_steps=34 format=3 uid="uid://c8hg1pj2wlawe"]
+
+[ext_resource type="PackedScene" uid="uid://ccqll273m2mkn" path="res://tscnes/room.tscn" id="1_swyc0"]
+[ext_resource type="Script" uid="uid://7iv7r4821g41" path="res://tscnes/room.gd" id="2_pw54o"]
+[ext_resource type="PackedScene" uid="uid://bjw1i8bvosxgv" path="res://tscnes/player.tscn" id="2_swyc0"]
+[ext_resource type="PackedScene" uid="uid://dgrwj1frbwgsx" path="res://tscnes/furniture.tscn" id="3_ugt76"]
+[ext_resource type="PackedScene" uid="uid://brwhhqr406lbn" path="res://tscnes/additional_furniture.tscn" id="4_ugt76"]
+[ext_resource type="Script" uid="uid://bfgamihqh5328" path="res://tscnes/furniture.gd" id="4_y4aud"]
+[ext_resource type="Texture2D" uid="uid://nrw6jxg74bc" path="res://Top-Down_Retro_Interior/TopDownHouse_SmallItems.png" id="5_bgtsk"]
+[ext_resource type="Script" uid="uid://ct1h7hy8m6bsd" path="res://tscnes/floor_letter.gd" id="6_h3dt4"]
+[ext_resource type="Script" uid="uid://bgq22w126c2xt" path="res://tscnes/behind_pot.gd" id="7_7wxq5"]
+[ext_resource type="Script" uid="uid://7iggovmupob4" path="res://tscnes/portray.gd" id="8_ikmie"]
+[ext_resource type="Texture2D" uid="uid://cfpwyhpjk3a3b" path="res://KeyboardLettersandSymbols-ezgif.com-crop.png" id="10_2c4wv"]
+[ext_resource type="Script" uid="uid://b7e0g7io8lc1d" path="res://tscnes/book_2.gd" id="10_yrhor"]
+[ext_resource type="PackedScene" uid="uid://q3lu75ijy6ax" path="res://tscnes/book.tscn" id="11_bp16e"]
+[ext_resource type="PackedScene" uid="uid://dtidxwc66iium" path="res://tscnes/page.tscn" id="13_dxosv"]
+[ext_resource type="PackedScene" uid="uid://b5g35gubpi5gh" path="res://tscnes/page_2.tscn" id="14_1d0w0"]
+[ext_resource type="PackedScene" uid="uid://hiaj8nc62225" path="res://tscnes/page3.tscn" id="14_2djcu"]
+[ext_resource type="PackedScene" uid="uid://bvsvfqmm1ulnd" path="res://tscnes/Behind Portrait.tscn" id="15_4nk0b"]
+[ext_resource type="Texture2D" uid="uid://djavddekec5ac" path="res://lamp.png" id="17_4nk0b"]
+[ext_resource type="Texture2D" uid="uid://cohd232owj48r" path="res://Top-Down_Retro_Interior/TopDownHouse_DoorsAndWindows.png" id="18_pw54o"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_h3dt4"]
+texture = ExtResource("5_bgtsk")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_7wxq5"]
+sources/1 = SubResource("TileSetAtlasSource_h3dt4")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bgtsk"]
+texture = ExtResource("5_bgtsk")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_h3dt4"]
+sources/0 = SubResource("TileSetAtlasSource_bgtsk")
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bgtsk"]
+radius = 11.401753
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_h3dt4"]
+radius = 14.142136
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_pw54o"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_pp0jm"]
+radius = 15.033297
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nxhte"]
+atlas = ExtResource("18_pw54o")
+region = Rect2(128, 0, 32, 51)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8idrq"]
+atlas = ExtResource("18_pw54o")
+region = Rect2(160, 0, 32, 51)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_skf4r"]
+atlas = ExtResource("18_pw54o")
+region = Rect2(96, 0, 32, 51)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_pp0jm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nxhte")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8idrq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_skf4r")
+}],
+"loop": false,
+"name": &"door",
+"speed": 6.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pp0jm"]
+size = Vector2(32, 47)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_pp0jm"]
+b = Vector2(28, 0)
+
+[node name="MAIN" type="Node2D"]
+y_sort_enabled = true
+
+[node name="room" parent="." instance=ExtResource("1_swyc0")]
+z_index = -12
+script = ExtResource("2_pw54o")
+
+[node name="player" parent="." instance=ExtResource("2_swyc0")]
+position = Vector2(280, 80)
+
+[node name="furniture" parent="." instance=ExtResource("3_ugt76")]
+position = Vector2(0, -8)
+script = ExtResource("4_y4aud")
+
+[node name="additional_furniture" parent="." instance=ExtResource("4_ugt76")]
+z_index = 1
+position = Vector2(18, 24.000002)
+
+[node name="floor_letter" type="TileMapLayer" parent="."]
+position = Vector2(-9, -7)
+tile_map_data = PackedByteArray(0, 0, 14, 0, 7, 0, 1, 0, 2, 0, 1, 0, 0, 0)
+tile_set = SubResource("TileSet_7wxq5")
+script = ExtResource("6_h3dt4")
+
+[node name="behind_pot" type="TileMapLayer" parent="."]
+position = Vector2(-27.999998, -9)
+rotation = 0.046523973
+tile_map_data = PackedByteArray(0, 0, 2, 0, 0, 0, 1, 0, 3, 0, 1, 0, 0, 0)
+tile_set = SubResource("TileSet_7wxq5")
+script = ExtResource("7_7wxq5")
+
+[node name="book1" type="TileMapLayer" parent="."]
+z_index = 1
+y_sort_enabled = true
+position = Vector2(-15, 20.999998)
+rotation = 0.046523973
+tile_map_data = PackedByteArray(0, 0, 1, 0, 2, 0, 1, 0, 1, 0, 3, 0, 0, 0)
+tile_set = SubResource("TileSet_7wxq5")
+
+[node name="clock" type="TileMapLayer" parent="."]
+z_index = 1
+position = Vector2(20, 19.999998)
+rotation = 0.029726313
+tile_map_data = PackedByteArray(0, 0, 16, 0, 250, 255, 1, 0, 5, 0, 0, 0, 0, 0, 16, 0, 251, 255, 1, 0, 5, 0, 1, 0, 0, 0)
+tile_set = SubResource("TileSet_7wxq5")
+
+[node name="portray" type="TileMapLayer" parent="."]
+position = Vector2(0, 8)
+tile_map_data = PackedByteArray(0, 0, 6, 0, 253, 255, 0, 0, 0, 0, 1, 0, 0, 0)
+tile_set = SubResource("TileSet_h3dt4")
+script = ExtResource("8_ikmie")
+
+[node name="book_area" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="book_area"]
+position = Vector2(10.000002, 67)
+rotation = 0.57708424
+shape = SubResource("CircleShape2D_bgtsk")
+
+[node name="k1" type="Sprite2D" parent="book_area"]
+visible = false
+z_index = 1
+position = Vector2(14, 60)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("10_2c4wv")
+
+[node name="book" parent="book_area" instance=ExtResource("11_bp16e")]
+visible = false
+
+[node name="flower_pot" type="Area2D" parent="."]
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="flower_pot"]
+position = Vector2(12.000002, 3)
+rotation = 0.57708424
+shape = SubResource("CircleShape2D_bgtsk")
+
+[node name="k2" type="Sprite2D" parent="flower_pot"]
+visible = false
+z_index = 1
+position = Vector2(20, -2)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("10_2c4wv")
+
+[node name="CanvasLayer" parent="flower_pot" instance=ExtResource("13_dxosv")]
+visible = false
+
+[node name="floor" type="Area2D" parent="."]
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="floor"]
+position = Vector2(222, 115)
+rotation = 0.57708424
+shape = SubResource("CircleShape2D_bgtsk")
+
+[node name="k3" type="Sprite2D" parent="floor"]
+visible = false
+z_index = 1
+texture_filter = 1
+position = Vector2(212.00002, 121)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("10_2c4wv")
+
+[node name="dummy_letter" parent="floor" instance=ExtResource("14_1d0w0")]
+visible = false
+
+[node name="wardrobe" type="Area2D" parent="."]
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="wardrobe"]
+position = Vector2(290, 72.999985)
+rotation = 0.57708424
+shape = SubResource("CircleShape2D_bgtsk")
+
+[node name="k4" type="Sprite2D" parent="wardrobe"]
+visible = false
+z_index = 1
+position = Vector2(285, 65)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("10_2c4wv")
+
+[node name="page3" parent="wardrobe" instance=ExtResource("14_2djcu")]
+visible = false
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(103, -10)
+shape = SubResource("CircleShape2D_h3dt4")
+
+[node name="k5" type="Sprite2D" parent="Area2D"]
+visible = false
+z_index = 1
+position = Vector2(96, -14)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("10_2c4wv")
+
+[node name="behind_portrait" parent="Area2D" instance=ExtResource("15_4nk0b")]
+visible = false
+
+[node name="book2" type="TileMapLayer" parent="."]
+y_sort_enabled = true
+position = Vector2(-15, 20.999998)
+rotation = 0.046523973
+tile_map_data = PackedByteArray(0, 0, 1, 0, 2, 0, 1, 0, 1, 0, 3, 0, 0, 0)
+tile_set = SubResource("TileSet_7wxq5")
+script = ExtResource("10_yrhor")
+
+[node name="lamp_area" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="lamp_area"]
+position = Vector2(216, 2)
+shape = SubResource("CircleShape2D_pw54o")
+
+[node name="Lamp" type="Sprite2D" parent="lamp_area"]
+visible = false
+position = Vector2(216.5, -17)
+texture = ExtResource("17_4nk0b")
+
+[node name="KeyboardLettersandSymbolsEzgif_comCrop" type="Sprite2D" parent="lamp_area"]
+visible = false
+position = Vector2(209.00002, -9)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("10_2c4wv")
+
+[node name="door_area" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="door_area"]
+visible = false
+position = Vector2(48, -4)
+shape = SubResource("CircleShape2D_pp0jm")
+
+[node name="KeyboardLettersandSymbolsEzgif_comCrop" type="Sprite2D" parent="door_area"]
+visible = false
+position = Vector2(57, -15)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("10_2c4wv")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+y_sort_enabled = true
+position = Vector2(48, -23.500002)
+scale = Vector2(1.25, 1.0392157)
+sprite_frames = SubResource("SpriteFrames_pp0jm")
+animation = &"door"
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(48, -24.5)
+shape = SubResource("RectangleShape2D_pp0jm")
+
+[node name="winning_area" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="winning_area"]
+position = Vector2(34, -28)
+shape = SubResource("SegmentShape2D_pp0jm")
+
+[connection signal="body_entered" from="book_area" to="book2" method="_on_book_area_body_entered"]
+[connection signal="body_exited" from="book_area" to="book2" method="_on_book_area_body_exited"]
+[connection signal="body_entered" from="flower_pot" to="behind_pot" method="_on_flower_pot_body_entered"]
+[connection signal="body_exited" from="flower_pot" to="behind_pot" method="_on_flower_pot_body_exited"]
+[connection signal="body_entered" from="floor" to="floor_letter" method="_on_floor_body_entered"]
+[connection signal="body_exited" from="floor" to="floor_letter" method="_on_floor_body_exited"]
+[connection signal="body_entered" from="wardrobe" to="furniture" method="_on_wardrobe_body_entered"]
+[connection signal="body_exited" from="wardrobe" to="furniture" method="_on_wardrobe_body_exited"]
+[connection signal="body_entered" from="Area2D" to="portray" method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="portray" method="_on_area_2d_body_exited"]
+[connection signal="body_entered" from="lamp_area" to="furniture" method="_on_lamp_area_body_entered"]
+[connection signal="body_exited" from="lamp_area" to="furniture" method="_on_lamp_area_body_exited"]
+[connection signal="body_entered" from="door_area" to="room" method="_on_door_area_body_entered"]
+[connection signal="body_exited" from="door_area" to="room" method="_on_door_area_body_exited"]
+[connection signal="frame_changed" from="AnimatedSprite2D" to="room" method="_on_animated_sprite_2d_frame_changed"]
+[connection signal="body_entered" from="winning_area" to="room" method="_on_winning_area_body_entered"]
